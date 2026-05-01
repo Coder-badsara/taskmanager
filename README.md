@@ -24,7 +24,7 @@ This project is a production-oriented internship assessment monorepo with a Djan
 ## 1. Clone repo
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/Coder-badsara/taskmanager.git
 cd Primetrade.ai
 ```
 
